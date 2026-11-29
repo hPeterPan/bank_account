@@ -1,4 +1,8 @@
+package src.test.java;
 import org.junit.jupiter.api.Test;
+
+import src.main.java.BankAccount;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 

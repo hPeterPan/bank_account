@@ -1,3 +1,4 @@
+package src.main.java;
 public class BankAccount
 {
     private double accountBalance = 0;
